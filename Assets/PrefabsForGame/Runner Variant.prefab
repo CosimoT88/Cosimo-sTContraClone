@@ -147,6 +147,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   movement: {fileID: 0}
+  timer: 2
   lookaheadDistant: 0.5
   GroundChecker: {fileID: 5824545890260634700}
 --- !u!114 &6395201474742487699
@@ -163,6 +164,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageOnContact
   damage: 1
   destroySelfOnDamage: 1
+  destroySelfOnContact: 0
+  spawnOnDamage: {fileID: 1520408942092362936, guid: 5be488517da242349ada3aacd032a936, type: 3}
+  spawnOnContact: {fileID: 0}
 --- !u!114 &3053259437422260749
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -6,6 +6,12 @@ public class DamageOnContact : MonoBehaviour
    public int damage = 1;
    public bool destroySelfOnDamage = true;
 
+   public bool destroySelfOnContact = false;
+
+   public GameObject spawnOnDamage = null; // Prefab to spawn when a hit deals damage
+
+   public GameObject spawnOnContact = null; // Prefab to spawn when hit but no damage
+
 
   //Functions
 void DealDamageTo(GameObject objectToDamage)
@@ -19,6 +25,24 @@ void DealDamageTo(GameObject objectToDamage)
          if(destroySelfOnDamage)
       {
          Destroy(gameObject);  
+      }
+
+      if(spawnOnDamage)
+      {
+        // Spawn prefab at our position
+          Instantiate(spawnOnDamage, transform.position, Quaternion.identity);
+      }
+    } else
+    {
+      if(destroySelfOnContact)
+      {
+         Destroy(gameObject);  
+      }
+
+      if(spawnOnContact)
+      {
+        // Spawn prefab at our position
+          Instantiate(spawnOnContact, transform.position, Quaternion.identity);
       }
     }
   }
