@@ -15,6 +15,10 @@ public class CharacterMovement : MonoBehaviour
 
     int terrainLayerMask;
 
+    //Audio
+    public AudioSource jumpAudioSource;
+    public AudioSource runAudioSource;
+
     public bool isJumpRequested = false;
 
     void Start()
@@ -24,6 +28,17 @@ public class CharacterMovement : MonoBehaviour
 
     void Update()
     {
+        //Want run audio to play when
+        if (moveInputDir.x != 0) //  and when we are trying to walk
+        {
+            if (runAudioSource) // The AudioSource reference is not null
+            {
+                if(!runAudioSource.isPlaying) //  its NOT already playing,
+                {
+                  runAudioSource.Play();
+                }
+            }    
+        }
         rb.linearVelocityX = moveInputDir.x * moveSpeed;
 
         if (isJumpRequested)
@@ -45,6 +60,10 @@ public class CharacterMovement : MonoBehaviour
     {
         if (isGrounded)
         {
+            if(jumpAudioSource) // Check if not null
+            {
+                jumpAudioSource.Play();
+            }
             rb.linearVelocityY = jumpForce;
             isJumpRequested = false;
         }
