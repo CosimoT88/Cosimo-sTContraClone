@@ -29,7 +29,7 @@ public class CharacterMovement : MonoBehaviour
     void Update()
     {
         //Want run audio to play when
-        if (moveInputDir.x != 0) //  and when we are trying to walk
+        if (moveInputDir.x != 0 && isGrounded) // we are trying to walk and on ground
         {
             if (runAudioSource) // The AudioSource reference is not null
             {
