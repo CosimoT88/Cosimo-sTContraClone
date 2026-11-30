@@ -264,7 +264,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58668e206ad3cc5408cae41f57c2814a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InitialVelocity
-  speed: 10
+  speed: 25
 --- !u!61 &3114804626488729454
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -325,6 +325,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   damage: 1
   destroySelfOnDamage: 1
-  destroySelfOnContact: 0
-  spawnOnDamage: {fileID: 1520408942092362936, guid: 5be488517da242349ada3aacd032a936, type: 3}
-  spawnOnContact: {fileID: 0}
+  destroySelfOnContact: 1
+  spawnOnDamage: {fileID: 7518719749782190640, guid: 2c4cf4c66afe81843bec85eeef2c5a54, type: 3}
+  spawnOnContact: {fileID: 1520408942092362936, guid: 5be488517da242349ada3aacd032a936, type: 3}

@@ -30,7 +30,8 @@ void DealDamageTo(GameObject objectToDamage)
       if(spawnOnDamage)
       {
         // Spawn prefab at our position
-          Instantiate(spawnOnDamage, transform.position, Quaternion.identity);
+          GameObject justSpawned = Instantiate(spawnOnDamage, transform.position, Quaternion.identity);
+          Destroy(justSpawned, 0.5f); // Destroy the spawn vfx anfter 0.5 seconds 
       }
     } else
     {
@@ -42,7 +43,8 @@ void DealDamageTo(GameObject objectToDamage)
       if(spawnOnContact)
       {
         // Spawn prefab at our position
-          Instantiate(spawnOnContact, transform.position, Quaternion.identity);
+         GameObject justSpawned = Instantiate(spawnOnContact, transform.position, Quaternion.identity);
+         Destroy(justSpawned, 0.5f); // Destroy the spawn vfx after 0.5 seconds
       }
     }
   }
