@@ -47,7 +47,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   prefabtoSpawn: {fileID: 2702415380941966179, guid: ca3d639a01b2dfa46b10ecb475e9aafd, type: 3}
-  secondspass: 4
+  secondspass: 4.9
   spawnIntervalSecs: 5
   isSpawning: 1
 --- !u!212 &3084858212374871585
