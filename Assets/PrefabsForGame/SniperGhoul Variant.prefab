@@ -44,6 +44,14 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300018, guid: c3a0ffcab94f86043aa02beca70d680b, type: 3}
+    - target: {fileID: 3664116890214295296, guid: 2c28306ce1e42934392f98e9892c2748, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6515602111186535438, guid: 9f7242dc4948db142912cb97969ec415, type: 3}
+    - target: {fileID: 3664116890214295296, guid: 2c28306ce1e42934392f98e9892c2748, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4956695875502846258, guid: 2c28306ce1e42934392f98e9892c2748, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.68
@@ -118,4 +126,16 @@ MonoBehaviour:
   HP: 3
   onDeath:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2

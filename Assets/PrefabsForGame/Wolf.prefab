@@ -86,6 +86,14 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300012, guid: c3a0ffcab94f86043aa02beca70d680b, type: 3}
+    - target: {fileID: 1476712776118243304, guid: b328c32f89f28104783d73caae324608, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 62eaa2a609276b64c826459c8cc52a9a, type: 3}
+    - target: {fileID: 1476712776118243304, guid: b328c32f89f28104783d73caae324608, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4622097898533163754, guid: b328c32f89f28104783d73caae324608, type: 3}
       propertyPath: m_Size.x
       value: 0.4577114
@@ -156,7 +164,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9135323633890475231, guid: b328c32f89f28104783d73caae324608, type: 3}
       propertyPath: m_Name
-      value: SniperGhould Variant
+      value: Wolf
       objectReference: {fileID: 0}
     - target: {fileID: 9135323633890475231, guid: b328c32f89f28104783d73caae324608, type: 3}
       propertyPath: m_Layer

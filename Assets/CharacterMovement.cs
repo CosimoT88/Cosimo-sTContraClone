@@ -24,10 +24,54 @@ public class CharacterMovement : MonoBehaviour
     void Start()
     {
         terrainLayerMask = LayerMask.GetMask("Terrain");
+        animator=GetComponent<Animator>();
+            
     }
+
+
+    //Animation 
+    public SpriteRenderer SpriteRenderer;//Set it in the inspector
+    public Animator animator;
+
 
     void Update()
     {
+
+        //flip based  on movement direction
+        if (moveInputDir.x<0)
+        {
+            SpriteRenderer.flipX = true;
+        }
+        else if (moveInputDir.x>0) 
+        {
+            SpriteRenderer.flipX=false;
+        }
+
+
+
+        if(animator)
+        {
+
+            if(isGrounded)
+            {
+                if (moveInputDir.x != 0)
+                {
+                    animator.Play("Run");
+                }
+                else
+                {
+                    animator.Play("Idle");
+                }
+            }  
+            else
+            {
+                animator.Play("Jump");
+            }
+                
+
+        }
+
+
         //Want run audio to play when
         if (moveInputDir.x != 0 && isGrounded) // we are trying to walk and on ground
         {
