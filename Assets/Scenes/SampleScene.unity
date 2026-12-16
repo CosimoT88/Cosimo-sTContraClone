@@ -10948,6 +10948,11 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!212 &599744062 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 7553234021088757087, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
+  m_PrefabInstance: {fileID: 2715305037343074205}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &606650086
 GameObject:
   m_ObjectHideFlags: 0
@@ -48528,11 +48533,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2204024014555170796, guid: ea46f96b1b8bad845bdb5c17e53c82e6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.307832
+      value: 3.19
       objectReference: {fileID: 0}
     - target: {fileID: 2204024014555170796, guid: ea46f96b1b8bad845bdb5c17e53c82e6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.510633
+      value: -2.11
       objectReference: {fileID: 0}
     - target: {fileID: 2204024014555170796, guid: ea46f96b1b8bad845bdb5c17e53c82e6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -48573,6 +48578,10 @@ PrefabInstance:
     - target: {fileID: 2478269682666598254, guid: ea46f96b1b8bad845bdb5c17e53c82e6, type: 3}
       propertyPath: m_Layer
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3084858212374871585, guid: ea46f96b1b8bad845bdb5c17e53c82e6, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7581434536808162780, guid: ea46f96b1b8bad845bdb5c17e53c82e6, type: 3}
       propertyPath: secondspass
@@ -51262,6 +51271,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 690b8aefced3f7b49b10ab6b5efbb6ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!95 &1735237265 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6292334410275109381, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
+  m_PrefabInstance: {fileID: 2715305037343074205}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1869486560
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -51583,6 +51597,18 @@ PrefabInstance:
       propertyPath: rb
       value: 
       objectReference: {fileID: 739562752}
+    - target: {fileID: 610812921768474342, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1735237265}
+    - target: {fileID: 610812921768474342, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
+      propertyPath: SpriteRenderer
+      value: 
+      objectReference: {fileID: 599744062}
+    - target: {fileID: 610812921768474342, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
+      propertyPath: isJumpRequested
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2216417615975469933, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.26
@@ -51635,11 +51661,16 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 7553234021088757087, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8261308168886669519, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects:
     - {fileID: 5028056193259158126, guid: cf33fa8e3389ece42805c2476c6b5870, type: 3}
     m_AddedGameObjects: []
